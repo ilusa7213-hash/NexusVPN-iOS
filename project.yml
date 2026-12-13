@@ -1,0 +1,14 @@
+name: NexusVPN
+options:
+  bundleIdPrefix: com.ilusa7213
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  NexusVPN:
+    type: application
+    platform: iOS
+    sources: [App.swift, ContentView.swift]
+    info:
+      path: Info.plist
+      properties:
+        UILaunchScreen: {}
