@@ -22,4 +22,3 @@ jobs:
       with:
         name: NexusVPN-IPA
         path: NexusVPN.ipa
-# Trigger build at 21:22:21
